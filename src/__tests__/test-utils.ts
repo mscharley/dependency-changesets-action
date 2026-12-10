@@ -17,7 +17,7 @@ export declare type DeepPartial<T>
 						: T);
 
 export const changesets = (inp: DeepPartial<ChangesetsConfiguration>): ChangesetsConfiguration =>
-	inp as ChangesetsConfiguration;
+	inp;
 export const input = (inp: DeepPartial<ActionInput>): ActionInput => inp as ActionInput;
 export const pr = (inp: DeepPartial<PullRequest>): PullRequest => inp as PullRequest;
 export const commit = (inp: DeepPartial<Commit>): Commit => inp as Commit;
