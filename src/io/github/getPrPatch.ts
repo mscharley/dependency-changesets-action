@@ -22,5 +22,5 @@ export const getPrPatch = async (
 		throw new Error('Patch from Github isn\'t a string');
 	}
 
-	return patchResponse.data as unknown as string;
+	return patchResponse.data;
 };

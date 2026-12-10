@@ -1,5 +1,5 @@
 Name: @actions/core
-Version: 3.0.0
+Version: 3.0.1
 License: MIT
 Private: false
 Description: Actions core lib
@@ -56,7 +56,7 @@ THE SOFTWARE.
 ---
 
 Name: undici
-Version: 6.25.0
+Version: 6.29.2
 License: MIT
 Private: false
 Description: An HTTP/1.1 client, written from scratch for Node.js
@@ -98,7 +98,7 @@ SOFTWARE.
 ---
 
 Name: @actions/http-client
-Version: 4.0.0
+Version: 4.0.1
 License: MIT
 Private: false
 Description: Actions Http Client
@@ -545,7 +545,7 @@ You may add additional accurate notices of copyright ownership.
 ---
 
 Name: yaml
-Version: 2.8.3
+Version: 2.9.1
 License: ISC
 Private: false
 Description: JavaScript parser and stringifier for YAML
@@ -806,7 +806,7 @@ License Text:
 ---
 
 Name: @octokit/endpoint
-Version: 11.0.3
+Version: 11.0.6
 License: MIT
 Private: false
 Description: Turns REST API endpoints into generic request options
@@ -839,51 +839,43 @@ THE SOFTWARE.
 
 ---
 
-Name: fast-content-type-parse
-Version: 3.0.0
+Name: content-type
+Version: 3.1.1
 License: MIT
 Private: false
-Description: Parse HTTP Content-Type header according to RFC 7231
-Repository: git+https://github.com/fastify/fast-content-type-parse.git
-Homepage: https://github.com/fastify/fast-content-type-parse#readme
-Author: Aras Abbasi <aras.abbasi@gmail.com>
-Contributors:
-  Gürgün Dayıoğlu <hey@gurgun.day> (https://heyhey.to/G)
-  Manuel Spigolon <behemoth89@gmail.com>
-  James Sumners (https://james.sumners.info)
-  Frazer Smith <frazer.dev@icloud.com> (https://github.com/fdawgs)
+Description: Create and parse HTTP Content-Type header
+Repository: undefined
+Author: Douglas Christopher Wilson <doug@somethingdoug.com>
 License Text:
 ===
 
-MIT License
+(The MIT License)
 
-Copyright (c) 2023 The Fastify Team
+Copyright (c) 2015 Douglas Christopher Wilson
 
-The Fastify team members are listed at https://github.com/fastify/fastify#team
-and in the README file.
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+'Software'), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
 Name: json-with-bigint
-Version: 3.5.8
+Version: 3.5.13
 License: MIT
 Private: false
 Description: JS library that allows you to easily serialize and deserialize data with BigInt values
@@ -917,7 +909,7 @@ SOFTWARE.
 ---
 
 Name: @octokit/request-error
-Version: 7.1.0
+Version: 7.1.2
 License: MIT
 Private: false
 Description: Error class for Octokit request errors
@@ -951,7 +943,7 @@ THE SOFTWARE.
 ---
 
 Name: @octokit/request
-Version: 10.0.8
+Version: 10.0.19
 License: MIT
 Private: false
 Description: Send parameterized requests to GitHub's APIs with sensible defaults in browsers and Node
@@ -985,7 +977,7 @@ THE SOFTWARE.
 ---
 
 Name: @octokit/graphql
-Version: 9.0.3
+Version: 9.0.6
 License: MIT
 Private: false
 Description: GitHub GraphQL API client for browsers and Node
@@ -1053,7 +1045,7 @@ THE SOFTWARE.
 ---
 
 Name: @octokit/core
-Version: 7.0.6
+Version: 7.0.8
 License: MIT
 Private: false
 Description: Extendable client for GitHub's REST & GraphQL APIs
@@ -1159,7 +1151,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ---
 
 Name: @octokit/plugin-throttling
-Version: 11.0.3
+Version: 11.0.5
 License: MIT
 Private: false
 Description: Octokit plugin for GitHub's recommended request throttling

@@ -1,9 +1,9 @@
 import { assert } from 'generic-type-guard';
 import { debug } from '@actions/core';
+import { debugJson } from '../debugJson.js';
 import type { OctokitClient } from '../OctokitClient.js';
 import { parseAllDocuments } from 'yaml';
 import type { TypeGuard } from 'generic-type-guard';
-import { debugJson } from '../debugJson.js';
 
 export const getOptionalFile
 	= (octokit: OctokitClient, owner: string, repo: string, ref: string) =>
