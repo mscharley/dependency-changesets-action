@@ -40,7 +40,7 @@
 		"@octokit/plugin-throttling": "^11.0.3",
 		"generic-type-guard": "^5.1.0",
 		"minimatch": "^11.0.0",
-		"parse-diff": "^0.11.1",
+		"parse-diff": "^0.14.0",
 		"yaml": "^2.8.3"
 	},
 	"devDependencies": {
