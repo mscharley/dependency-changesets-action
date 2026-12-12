@@ -27,7 +27,7 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0
       minimatch:
-        specifier: ^11.0.0
+        specifier: ^11.0.12
         version: 11.0.12
       parse-diff:
         specifier: ^0.11.1
