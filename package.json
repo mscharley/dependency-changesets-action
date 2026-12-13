@@ -34,10 +34,10 @@
 	"license": "MIT",
 	"dependencies": {
 		"@actions/core": "^3.0.1",
-		"@octokit/core": "^7.0.6",
+		"@octokit/core": "^7.0.8",
 		"@octokit/plugin-paginate-rest": "^14.0.0",
 		"@octokit/plugin-rest-endpoint-methods": "^17.0.0",
-		"@octokit/plugin-throttling": "^11.0.3",
+		"@octokit/plugin-throttling": "^11.0.5",
 		"generic-type-guard": "^5.1.0",
 		"minimatch": "^11.0.12",
 		"parse-diff": "^0.11.1",
