@@ -51,7 +51,7 @@
 		"@mscharley/eslint-config": "4.3.0",
 		"@mscharley/prettier-config": "3.1.9",
 		"@rollup/plugin-commonjs": "29.1.2",
-		"@rollup/plugin-node-resolve": "16.0.3",
+		"@rollup/plugin-node-resolve": "16.1.0",
 		"@rollup/plugin-typescript": "12.3.1",
 		"@swc/jest": "0.2.39",
 		"@types/jest": "30.0.0",
