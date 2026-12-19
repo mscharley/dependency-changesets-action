@@ -44,8 +44,8 @@
 		"yaml": "^2.9.1"
 	},
 	"devDependencies": {
-		"@graphql-codegen/cli": "7.0.0",
-		"@graphql-codegen/typescript": "6.0.1",
+		"@graphql-codegen/cli": "7.4.6",
+		"@graphql-codegen/typescript": "6.1.2",
 		"@graphql-typed-document-node/core": "3.3.0",
 		"@jest/globals": "30.3.0",
 		"@mscharley/eslint-config": "4.3.0",
