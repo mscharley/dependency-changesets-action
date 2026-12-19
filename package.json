@@ -39,7 +39,7 @@
 		"@octokit/plugin-rest-endpoint-methods": "^17.0.0",
 		"@octokit/plugin-throttling": "^11.0.5",
 		"generic-type-guard": "^5.1.0",
-		"minimatch": "^11.0.12",
+		"minimatch": "^11.0.13",
 		"parse-diff": "^0.11.1",
 		"yaml": "^2.9.1"
 	},
