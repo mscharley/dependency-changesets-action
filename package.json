@@ -55,7 +55,7 @@
 		"@rollup/plugin-typescript": "12.4.0",
 		"@swc/jest": "0.2.39",
 		"@types/jest": "30.0.0",
-		"@types/node": "24.12.2",
+		"@types/node": "24.19.5",
 		"jest": "30.5.2",
 		"js-yaml": "4.3.3",
 		"make-coverage-badge": "1.2.0",
