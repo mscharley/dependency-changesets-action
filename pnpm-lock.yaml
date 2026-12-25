@@ -85,8 +85,8 @@ importers:
         specifier: 4.60.2
         version: 4.60.2
       rollup-plugin-license:
-        specifier: 3.7.2
-        version: 3.7.2(picomatch@4.0.7)(rollup@4.60.2)
+        specifier: 3.8.0
+        version: 3.8.0(picomatch@4.0.7)(rollup@4.60.2)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -3343,11 +3343,11 @@ packages:
   rfdc@1.4.1:
     resolution: {integrity: sha512-q1b3N5QkRUWUl7iyylaaj3kOpIT0N2i9MqIEQXP73GVsN9cw3fdx8X63cEmWhJGi2PPCF23Ijp7ktmd39rawIA==}
 
-  rollup-plugin-license@3.7.2:
-    resolution: {integrity: sha512-xsEifZTR9xIFzgXqhNEoWmdM8mwLyEynXr50krGTCv/OhBAXS8+YFDWpD7pdT3Q1DZdt9T9yu7sACEfYiRdq8A==}
+  rollup-plugin-license@3.8.0:
+    resolution: {integrity: sha512-k5FZX9NyCpYKBHE2KaLUl2dfffZVEa57H/2mAObki7B1R27zmMod2mfnQoBsI5/FAoHWQbbRdPmI7ea41WNrYQ==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.0.0 || ^2.0.0 || ^3.0.0 || ^4.0.0
+      rollup: ^1.0.0 || ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0
 
   rollup@4.60.2:
     resolution: {integrity: sha512-J9qZyW++QK/09NyN/zeO0dG/1GdGfyp9lV8ajHnRVLfo/uFsbji5mHnDgn/qYdUHyCkM2N+8VyspgZclfAh0eQ==}
@@ -7535,7 +7535,7 @@ snapshots:
 
   rfdc@1.4.1: {}
 
-  rollup-plugin-license@3.7.2(picomatch@4.0.7)(rollup@4.60.2):
+  rollup-plugin-license@3.8.0(picomatch@4.0.7)(rollup@4.60.2):
     dependencies:
       commenting: 1.1.0
       fdir: 6.5.0(picomatch@4.0.7)
