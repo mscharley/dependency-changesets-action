@@ -61,7 +61,7 @@
 		"make-coverage-badge": "1.2.0",
 		"rollup": "4.60.2",
 		"rollup-plugin-license": "3.8.0",
-		"typescript": "6.0.3"
+		"typescript": "7.1.2"
 	},
 	"packageManager": "pnpm@10.34.10",
 	"pnpm": {
