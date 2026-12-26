@@ -59,7 +59,7 @@
 		"jest": "30.5.2",
 		"js-yaml": "4.3.3",
 		"make-coverage-badge": "1.2.0",
-		"rollup": "4.60.2",
+		"rollup": "5.2.1",
 		"rollup-plugin-license": "3.8.0",
 		"typescript": "6.0.3"
 	},
